@@ -1,0 +1,4 @@
+.env
+mypracticeenv
+__pycache__
+docker-compose.yml
